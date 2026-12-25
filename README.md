@@ -1,4 +1,4 @@
-# موقع «سند الأصالة» — sand alasalah
+# موقع «سند الأصالة» — sand alasalah Company
 
 الموقع الرسمي للشركة: https://sandalasalah.com
 
